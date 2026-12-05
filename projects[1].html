@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects | Ziad Alsahat</title>
+<meta name="description" content="Ziad Alsahat, Network &amp; Cybersecurity Engineer in the making. Cisco CCST Cybersecurity certified.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a class="logo" href="index.html">ZA</a><div><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" class="on">Projects</a><a href="lab.html">Lab</a><a href="certificates.html">Certificates</a><a href="contact.html">Contact</a></div></nav>
+<header class="hero sm"><canvas id="mx"></canvas><div class="in"><div class="mono" style="color:#39ff88">root@ziad:~$ cd projects</div><h1>Projects</h1></div></header>
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><span class="state mono">NETWORKING + EMBEDDED · IN PROGRESS</span><h3>Smart Guard</h3><p>A protection project with two parts. The network part, built in Packet Tracer (router, ASA firewall, VLANs, DHCP), keeps malicious IPs out using ACLs. In the ping test, the internal PC reaches the attacker side but the attacker's ping to PC3 fails. A Python script that reads router logs and generates block commands is being built.</p><img class="shot" src="images/shots/smart-guard-network.jpg" data-cap="Smart Guard network in Cisco Packet Tracer" alt="Smart Guard network topology and ping test in Cisco Packet Tracer"><p>The embedded part is an ESP32 alarm, simulated in Wokwi with LEDs, a buzzer, a button, and SD card logging.</p><img class="shot" src="images/shots/smart-guard-esp32.jpg" data-cap="Smart Guard ESP32 alarm in Wokwi" alt="Smart Guard ESP32 alarm simulation in Wokwi"><span class="pill">Packet Tracer</span><span class="pill">ACL</span><span class="pill">ESP32</span><span class="pill">Wokwi</span><span class="pill">Automation</span></div>
+<div class="card"><span class="state mono">ENGINEERING · IN PROGRESS</span><h3>AquaGuard</h3><p>A portable, low-cost multi-stage water filter bottle designed to resist clogging and be easy to clean. Experiments compare filtration efficiency and flow rate against a traditional design.</p><span class="pill">Design</span><span class="pill">Experiments</span></div>
+<div class="card"><span class="state mono">ENGINEERING · CONCEPT</span><h3>Sound-Based Leak Detection</h3><p>A microphone on pipes records sound, a computer tells normal pipe sound from leak sound, and raises an alert on abnormal sound, so leaks are found early.</p><span class="pill">Sensors</span><span class="pill">Sound analysis</span></div>
+<div class="card"><span class="state mono">LIVE · FINISHED</span><h3>Hatli Fanni (هاتلي فني)</h3><p>A finished project that connects people with technicians on demand. It is in real use.</p><p><a class="btn" href="https://ziadalsahat82-netizen.github.io/ziadalsahat82-netizen-s-Project/" target="_blank" rel="noopener">Visit project</a></p><span class="pill">Product</span><span class="pill">Live</span></div>
+</div>
+<p class="note">Tap a screenshot to enlarge.</p>
+</section>
+<footer><div><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="lab.html">Lab</a><a href="certificates.html">Certificates</a><a href="contact.html">Contact</a></div><p>Ziad Alsahat · Networking &amp; Cybersecurity student · © Ziad Alsahat</p></footer>
+<script src="main.js" defer></script>
+</body>
+</html>

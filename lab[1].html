@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lab | Ziad Alsahat</title>
+<meta name="description" content="Ziad Alsahat, Network &amp; Cybersecurity Engineer in the making. Cisco CCST Cybersecurity certified.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a class="logo" href="index.html">ZA</a><div><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="lab.html" class="on">Lab</a><a href="certificates.html">Certificates</a><a href="contact.html">Contact</a></div></nav>
+<header class="hero sm"><canvas id="mx"></canvas><div class="in"><div class="mono" style="color:#39ff88">root@ziad:~$ cd lab</div><h1>Lab</h1></div></header>
+<section id="lab">
+<h2>Network lab <span class="note">DEMO DATA</span></h2>
+<p class="note">Click a device to inspect it. The topology is simulated, loosely based on my ACL project. No real network is connected.</p>
+<div class="lab">
+<div class="card"><svg viewBox="0 0 420 250" width="100%" role="img" aria-label="Simulated network topology">
+<line class="link" id="l1" x1="60" y1="40" x2="150" y2="125"/><line class="link" x1="150" y1="125" x2="250" y2="125"/><line class="link" x1="250" y1="125" x2="340" y2="60"/><line class="link" x1="250" y1="125" x2="340" y2="190"/><line class="link" x1="150" y1="125" x2="60" y2="210"/>
+<g class="node" data-id="atk" transform="translate(20,20)"><rect width="80" height="40" rx="8"/><text x="40" y="24" text-anchor="middle">Attacker</text></g>
+<g class="node" data-id="asa" transform="translate(110,105)"><rect width="80" height="40" rx="8"/><text x="40" y="24" text-anchor="middle">ASA</text></g>
+<g class="node" data-id="r1" transform="translate(210,105)"><rect width="80" height="40" rx="8"/><text x="40" y="24" text-anchor="middle">Router</text></g>
+<g class="node" data-id="sw" transform="translate(300,40)"><rect width="80" height="40" rx="8"/><text x="40" y="24" text-anchor="middle">Switch</text></g>
+<g class="node" data-id="pc" transform="translate(300,170)"><rect width="80" height="40" rx="8"/><text x="40" y="24" text-anchor="middle">LAN PCs</text></g>
+<g class="node" data-id="net" transform="translate(20,190)"><rect width="80" height="40" rx="8"/><text x="40" y="24" text-anchor="middle">Internet</text></g>
+</svg>
+<div class="btns"><button class="btn" id="simAtk">Simulate attack</button><button class="btn" id="simFail">Simulate router failure</button></div></div>
+<div class="card panel mono" id="info" style="font-size:.85rem"><b>Select a device</b></div>
+</div>
+</section>
+<section id="soc">
+<h2>Security operations <span class="note">DEMO DATA</span></h2>
+<p class="note">A simulated SOC view of how monitoring could look. Not connected to any real infrastructure.</p>
+<div class="kpis"><div class="card kpi"><b id="k1">0</b><span>Events (demo)</span></div><div class="card kpi"><b id="k2">0</b><span>Blocked IPs (demo)</span></div><div class="card kpi"><b id="k3">0</b><span>Packets/s (demo)</span></div></div>
+<div class="grid"><div class="card"><b>Network traffic</b><div class="bars" id="bars"></div></div><div class="card"><b>Event timeline</b><ul class="log mono" id="log"></ul></div></div>
+</section>
+<footer><div><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="lab.html">Lab</a><a href="certificates.html">Certificates</a><a href="contact.html">Contact</a></div><p>Ziad Alsahat · Networking &amp; Cybersecurity student · © Ziad Alsahat</p></footer>
+<script src="main.js" defer></script>
+</body>
+</html>
